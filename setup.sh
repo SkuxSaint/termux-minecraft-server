@@ -22,7 +22,7 @@ SERVER_DIR="$HOME/minecraft-server"
 mkdir -p "$SERVER_DIR"
 cd "$SERVER_DIR"
 
-USER_AGENT="termux-mc-setup/1.0 (https://github.com/YOURNAME/YOURREPO)"
+USER_AGENT="termux-mc-setup/1.0 (https://github.com/SkuxSaint/termux-minecraft-server)"
 
 # ---- 4. Pick a Minecraft version ----
 read -p "Minecraft version (e.g. 1.21.10), or press Enter for latest: " MC_VERSION
